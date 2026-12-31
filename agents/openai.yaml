@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文主线自查"
+  short_description: "从审稿人的视角核对研究动机、方法、图表和结论，列出最值得改的三处"
+  default_prompt: "请用 $paper-logic-check 检查我提供的论文材料。把问题、方法、证据与结论逐项对应，指出最影响判断的缺口，保留原始数字与适用条件。"
